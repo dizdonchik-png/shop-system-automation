@@ -18,4 +18,4 @@ async function apiLogin(request, credentials) {
   return await response.json(); 
 }
 
-module.exports = { loginAs, apiLogin };
+module.exports = { loginAs, apiLogin, API_URL };
